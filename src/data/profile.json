@@ -1,6 +1,13 @@
 {
   "experiences": [
     {
+      "company": "PT Denki Engineering",
+      "period": "Januaury 2025 – Present",
+      "role": "IT Staff",
+      "desc": "Developed and maintained internal web applications using React, Node.js, and RESTful APIs, managing database integrations and implementing system improvements and automation to enhance operational efficiency and application performance.",
+      "color": "#2f7a72"
+    },
+    {
       "company": "PT Hacktivate Teknologi Indonesia",
       "period": "February 2026 – July 2026",
       "role": "Curriculum Developer and Instructor Full-Stack JavaScript",
@@ -20,6 +27,13 @@
       "role": "Business Intelligence Developer",
       "desc": "Developed Power BI dashboards for Danone (Pharma & Finance), reconfigured Row Level Security, and enabled sales teams to monitor performance. Built SSIS ETL for Avrist Assurance and created Tableau dashboards, cutting ETL load time from 80% to 40%.",
       "color": "#e66a3a"
+    },
+    {
+      "company": "Sekolah Karakter Lashira",
+      "period": "June 2023 – December 2023",
+      "role": "IT Staff",
+      "desc": "Developed end-to-end BI solutions by building Power BI dashboards, optimizing SSIS ETL workflows to reduce data loading time by 50%, and delivering data modeling and reporting capabilities.",
+      "color": "#e0af1e"
     },
     {
       "company": "PT Cybertrend Intrabuana",
@@ -241,6 +255,18 @@
     }
   ],
   "certifications": [
+    {
+      "provider": "Databricks",
+      "name": "Databricks Fundamental Accreditation",
+      "issued": "November 2026",
+      "link": "https://drive.google.com/file/d/1EkZw6c5DXSW2KpdErht1FfL5Z-1caKLg/view?usp=sharing"
+    },
+    {
+      "provider": "Databricks",
+      "name": "Databricks Fundamental",
+      "issued": "November 2026",
+      "link": "https://drive.google.com/file/d/1sspu4C6iGXi-RcQoPEh8ENFNzsl65U7q/view?usp=sharing"
+    },
     {
       "provider": "Hacktiv8 Bootcamp",
       "name": "Fullstack Javascript Immersive",
